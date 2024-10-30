@@ -31,7 +31,14 @@ Please note that for these common steps, you need to set up Node.js and use the 
      In pgAdmin, set up your database server configuration requirements such as user, host, database name, password, and port. Furthermore connect your express.js with the database server.
      All of this information can be stored in the .env file for security purposes. Add the connection to your prisma.shema file: 
 
-    <img src="image.png" alt="Database connection Configuration" style="width:250px;"/>
+```j
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+ ```
+
 
 3. Install the Prisma ORM to connect Prisma with the PostgreSQL Database Server:
     
@@ -52,13 +59,31 @@ Please note that for these common steps, you need to set up Node.js and use the 
 
 4. Set up the Express.js Backend Logic to Use Prisma Client: 
 
-    <img src="image-1.png" alt="Express.js Backend Handler Logic" style="width:400px;"/>
+```j
+import { PrismaClient } from "@prisma/client"
+const prisma = new PrismaClient()
+
+```
 
 => Operation Example with the Prisma Client:
-      
-    
-<img src="image-3.png" alt="Prisma Client Operation Example" style="width:400px;"/>
+   
+```j
+export async function getUserNotification (req: AuthenticatedRequest, res: Response): Promise<void>{
 
+    const currentUser = req.user
+
+
+    try {
+        if (currentUser) {
+           
+            const trackNotification = await prisma.notification.findMany({
+                  where: {
+                        currentUser_notified_Id: currentUser.userId
+                }, 
+
+            }) 
+
+```
 
 
 

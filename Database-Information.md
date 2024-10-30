@@ -19,11 +19,12 @@ Please note that for these common steps, you need to set up Node.js and use the 
 
 2. Set up the Prisma Client on your prisma.shema file:
   
-  
+```j
+
   generator client {
   provider = "prisma-client-js"
 }
- 
+ ```
 
     
 3. Create the Database Server through pgAdmin (DBMS):

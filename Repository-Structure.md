@@ -1,6 +1,10 @@
-### Server Side Repository Structure
+ <div align="center">
 
-The following tree represents the server-side structure and includes a brief description of each directory's role
+ ### Server Side Repository Structure
+</div>
+
+
+#### The following tree represents the server-side structure and includes a brief description of each directory's role
 --- 
 
 ```plaintext

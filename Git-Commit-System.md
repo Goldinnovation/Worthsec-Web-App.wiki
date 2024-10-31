@@ -3,6 +3,7 @@
  ### Welcome to the Git Code Comment System Guide page.
 </div>
 <div align="center">
+
 ## This project uses the Atomic Commit strategy
 </div>
 

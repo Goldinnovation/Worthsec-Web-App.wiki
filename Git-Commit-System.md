@@ -20,7 +20,9 @@
 2. Multiple line commit: You can create this commit with this command: git commit -m "Commit Title" -m "Commit Description"
 
 
-#### Commit Structure
+#### Commit Roles
+
+Adding in commit in this project contains specific roles that 
 
 
 

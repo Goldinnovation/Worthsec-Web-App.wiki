@@ -15,7 +15,7 @@
 
 </br>
 
-Atomic Git commit is a commit strategy that focuses on a single action. 
+A Atomic Git commit is a commit strategy that focuses on a single action. 
 
 ### What does that mean? 
 </br>

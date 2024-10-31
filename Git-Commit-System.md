@@ -2,13 +2,12 @@
 
  ### Welcome to the Git Code Comment System Guide page.
 </div>
----
 
 ### This project uses the Atomic Commit strategy
 
 </br>
 
-### What is an Atomic git commit?
+####  What is an Atomic git commit?
 
 </br>
 

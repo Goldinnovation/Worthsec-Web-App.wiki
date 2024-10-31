@@ -21,14 +21,14 @@
 
 Atomic Git commit is a commit strategy that focuses on a single action. 
 
-What does that mean? 
+### What does that mean? 
 when ever you create a feature or integration, please commit!
 When ever you update a function or file, please commit!
 
 
-How does it work? 
+### How does it work? 
 
-Whenever you do a change or multiple change in the project do commit specifyied on the change. 
+Whenever you do a change or multiple changes in the project, do a specified commit on the change. 
 
 1. Use the command git status to see you changes: 
 

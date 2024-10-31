@@ -1,3 +1,4 @@
+```plaintext
 ├───server
 │   ├───config
 │   ├───controller
@@ -37,3 +38,4 @@
     ├───sliderutils
     ├───userFeed
     └───userfriendsutils
+```

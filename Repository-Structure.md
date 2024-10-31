@@ -12,29 +12,25 @@
 
 ```plaintext
 ├───server
-│   ├───__tests__ 
-│   │   ├───Integration 
-│   │   └───Unit
 │   ├───config  # Handles the configuration logic
-│   ├───controller
+│   ├───controller  # Handles the controller functions
 │   │   ├───Auth
 │   │   ├───Event
 │   │   └───User
-│   ├───libs
+│   ├───lib  # Handles the mock libraries
 │   │   └───__mocks__
-│   ├───Middlware
+│   ├───Middlware # Handles the middleware logic 
 │   │   ├───Auth
 │   │   └───User
-│   ├───prisma
+│   ├───prisma # Contains the ORM schema and migration history
 │   │   └───migrations
 │   │       ├───20230928140005_init
 │   │       ├───20230928140316_init ...
-│   ├───router
+│   ├───router  # handles the api endpoints 
 │   │   ├───Auth
 │   │   ├───Event
 │   │   └───User
-│   ├───utils
-│   └───__tests__
+│   └───__tests__ # Handles the testing operations
 │       ├───Integration
 │       └───unit
 

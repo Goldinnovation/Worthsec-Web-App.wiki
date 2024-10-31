@@ -30,7 +30,7 @@ When ever you update a function or file, please commit!
 
 Whenever you do a change or multiple changes in the project, do a specified commit on the change. 
 
-1. Use the command git status to see you changes: 
+1. Use the command git status to see your changes: 
 
 ![image](https://github.com/user-attachments/assets/2e2d224f-cb14-4a01-8786-900f99878cc1)
 

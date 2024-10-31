@@ -12,7 +12,9 @@
 
 ```plaintext
 ├───server
-│   ├───controller
+│   ├───__tests__ 
+│   │   ├───Integration 
+│   │   ├───Unit
 │   ├───config #handles the configurational 
 │   ├───controller
 │   │   ├───Auth

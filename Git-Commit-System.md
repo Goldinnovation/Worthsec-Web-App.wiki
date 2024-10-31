@@ -39,17 +39,20 @@ Whenever you do a change or multiple changes in the project, do a specified comm
 2. Create a commit which is related to the changes by following the steps: 
  
   2.1 Use git add on the specified change
+  ```bash
+   git add README.md 
+   ```
 
-  ![image](https://github.com/user-attachments/assets/ad727909-7a62-45a6-9d17-7b2c7a134d2c)
 
   2.2 Describe the changes on the commit
   ```bash
   git commit -m"Updated the README file by changing the Headline Project Setup and Contribution Guide to Project Setup and Contribution Guide - Backend"
    ```
-![image](https://github.com/user-attachments/assets/511a0a08-f953-44d7-a204-64f89439a587)
 
-  2.3 Push the commit
-![image](https://github.com/user-attachments/assets/29621fb7-e874-4029-af7e-acc7c287d95c)
+  2.3 Push the commit:
+  ```bash
+   git push 
+   ```
 
 
 ---

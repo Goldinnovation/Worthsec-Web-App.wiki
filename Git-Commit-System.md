@@ -4,7 +4,7 @@
 </div>
 <div align="center">
 
-## This project uses the Atomic Commit strategy
+#### This project uses the Atomic Commit strategy
 </div>
 
 </br>

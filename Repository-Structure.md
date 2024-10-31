@@ -12,7 +12,8 @@
 
 ```plaintext
 ├───server
-│   ├───config #
+│   ├───controller
+│   ├───config #handles the configurational 
 │   ├───controller
 │   │   ├───Auth
 │   │   ├───Event

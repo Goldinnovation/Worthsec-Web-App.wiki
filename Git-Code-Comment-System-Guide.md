@@ -6,7 +6,7 @@
 
  <div align="center">
 
- #### This guide introduces you to the different way of code commits in this project. 
+ #### This guide introduces you to the different ways of code commits in this project. 
 </div>
 
 

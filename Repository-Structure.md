@@ -1,7 +1,11 @@
 ### Server Side Repository Structure
+
+The following tree represents the server-side structure and includes a brief description of each directory's role
+--- 
+
 ```plaintext
 ├───server
-│   ├───config
+│   ├───config #
 │   ├───controller
 │   │   ├───Auth
 │   │   ├───Event
@@ -23,20 +27,5 @@
 │   └───__tests__
 │       ├───Integration
 │       └───unit
-├───Service
-│   └───Explore
-├───styles
-│   ├───exploreStyle
-│   ├───searchStyle
-│   └───sliderStyle
-├───SVG
-└───utils
-    ├───connectUtils
-    ├───header
-    ├───homeUtils
-    ├───notification
-    ├───searchutils
-    ├───sliderutils
-    ├───userFeed
-    └───userfriendsutils
+
 ```

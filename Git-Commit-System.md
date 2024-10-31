@@ -2,16 +2,9 @@
 
  ### Welcome to the Git Code Comment System Guide page.
 </div>
-
-
- <div align="center">
-
- #### This guide introduces you to the code commit strategy of this project. 
-</div>
-
 ---
 
-#### This project uses the Atomic Commit strategy
+### This project uses the Atomic Commit strategy
 
 </br>
 

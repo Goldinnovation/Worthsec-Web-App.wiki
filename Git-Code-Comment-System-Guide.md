@@ -1,6 +1,9 @@
-<div align="center">
- # Welcome to the Git Code Comment System Guide page.
+ <div align="center">
+
+ ### Welcome to the Git Code Comment System Guide page.
 </div>
+
+
  
 <div align="center">
  ###This guide introduces you to the different way of code commits in this project. 

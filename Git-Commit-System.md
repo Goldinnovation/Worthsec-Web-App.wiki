@@ -9,7 +9,7 @@
  #### This guide introduces you to the different ways of code commits in this project. 
 </div>
 
-
+---
 
 #### The code commits are categorized into two groups: 
 </br>

@@ -14,8 +14,8 @@
 ├───server
 │   ├───__tests__ 
 │   │   ├───Integration 
-│   │   ├───Unit
-│   ├───config #handles the configurational 
+│   │   └───Unit
+│   ├───config  # Handles the configuration logic
 │   ├───controller
 │   │   ├───Auth
 │   │   ├───Event

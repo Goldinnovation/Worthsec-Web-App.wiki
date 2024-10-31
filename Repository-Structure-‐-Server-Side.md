@@ -1,3 +1,4 @@
+### Server Side Repository Structure
 ```plaintext
 ├───server
 │   ├───config

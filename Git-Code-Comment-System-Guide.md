@@ -4,10 +4,12 @@
 </div>
 
 
- 
-<div align="center">
- ###This guide introduces you to the different way of code commits in this project. 
+ <div align="center">
+
+ #### This guide introduces you to the different way of code commits in this project. 
 </div>
+
+
 
 #### The code commits are categorized into two groups: 
 </br>

@@ -6,6 +6,7 @@ Content:
 
 - [Repository Structure](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Repository-Structure) - A overview of the repository structure
 - [Git Commit System Guide](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Git-Commit-System) - A guide on Code Comment System
+- Code Comments 
 - Error Handeling
 - Testing Strategy
 - Integrated Clean Code Principles 

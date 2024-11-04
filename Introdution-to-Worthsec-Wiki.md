@@ -5,8 +5,8 @@ The following information are related to the software infrastructure of Worthsec
 Content: 
 
 - [Repository Structure](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Repository-Structure) - A overview of the repository structure
-- [Git Commit System Guide](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Git-Commit-System) - A guide on git commit System
-- [Code Comments](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Code-Comments) - Explanation to the use of code comments 
+- [Git Commit System Guide](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Git-Commit-System) - A guide on how to do git commits 
+- [Code Comments](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Code-Comments) - Explanation of Code Comments used in this project
 - Error Handeling
 - Testing Strategy
 - Integrated Clean Code Principles 

@@ -1,9 +1,21 @@
 
 
+
+
 Example of a not cleaned Code: 
+
+Code smells: 
+- does not follow consistent naming conventions below uses snake_case rather than camelcase 
+- uses try, catch block wrong 
+- has dead codes in the function 
+- Early Returns prevent further execution
+- bad Error identification and messages
+- includes Polymorphism 
+
+
 ```js
 
-code smells: 
+
 
   async function  userJoinEvent (req: AuthenticatedRequest, res: Response): Promise<void> {
 
@@ -43,45 +55,42 @@ code smells:
 ```js
 
 
-  async function  userJoinEvent (req: AuthenticatedRequest, res: Response): Promise<void> {
+async function userJoinEvent(req: AuthenticatedRequest, res: Response): Promise<void> {
     try {
 
-    const joinedUserId = req.user.userId
-    const joinedEventId = req.body.joinEventId
+        const userId = req.user.userId
+        const eventId = req.body.joinEventId
 
-    if(!joinedUserId) {
-        res.status(400).json({ message: 'Invalid Request, joined_user_id on  handler function userJoinEvent does not exist' });
-    }
+        if (!userId) {
+            res.status(400).json({ message: 'Invalid Request, userId is required' });
+            return;
+        }
 
-    if(!joinedEventId) {
-        res.status(400).json({ message: 'Invalid Request, joined_event_id on  handler function userJoinEvent does not exist' });
-      }
+        if (!eventId) {
+            res.status(400).json({ message: 'Invalid Request, eventId is required' });
+            return;
+        }
 
 
-    const getUserJoinedEvents = async() => {
+        await prisma.userJoinEvent.create({
+            data:
+            {
+                user_id: userId,
+                event_id: eventId
+            }
+        })
 
-            const joinusertoEvent = await prisma.userJoinEvent.create({
-                data:
-                {
-                    user_id: joinedUserId,
-                    event_id: joinedEventId
-                }
-            })
-            res.status(200).json({ message: "user successfully Join a event" })
-    }
+        res.status(200).json({ message: "user successfully Join a event" })
 
-        await getUserJoinedEvents()
-           
+
 
     } catch (error) {
-        console.log('Unexpected server side Error on userJoinEvent function:', error)
-        res.status(500).json({ message: "Unexpected Error on serverside", error })
+        console.error('Unexpected server-side error in userJoinEvent function:', error)
+        res.status(500).json({ message: "Unexpected Error on the server side", error })
 
     }
 
 }
-
-
 
 
 ```

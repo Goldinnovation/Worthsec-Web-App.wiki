@@ -9,7 +9,7 @@ This project uses two different types of comments: the first is a simple documen
 
 ### Documentation description comment
 
-The documentation description comment provides a simple, single-line explanation about the algorithm. This approach is mostly used when we want to explain the logic of a function.
+The documentation comment provides a simple, single-line explanation of the algorithm. This approach is mostly used for explaining complex functions
 
 Example: 
 

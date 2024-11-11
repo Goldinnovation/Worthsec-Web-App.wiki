@@ -8,7 +8,7 @@ Content:
 - [Git Commit System Guide](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Git-Commit-System) - A guide on how to do git commits 
 - [Code Comments](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Code-Comments) - Explanation of code comments used in this project
 - [Error Handling](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Error-Handling) - Error Handling Structure
-- [Unit - Testing Strategy](Unit - Testing Strategy)Testing Strategy
+- [Unit - Testing Strategy](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Unit-%E2%80%90-Testing-Strategy)Testing Strategy
 - Integrated Clean Code Principles 
 - [Database ](https://github.com/Goldinnovation/Worthsec-Web-App/wiki/Database) - A guide on how to set up and connect to the database system, including an ERD of the database. 
 

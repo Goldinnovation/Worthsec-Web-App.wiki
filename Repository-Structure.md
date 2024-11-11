@@ -33,10 +33,7 @@
 │   └───__tests__ # Handles the testing operations
 │       ├───Integration
 │       └───unit
-│        ├───Auth 
-│        ├───Event  
-│             ├───Error 
-│        └───User
+
          
    
 

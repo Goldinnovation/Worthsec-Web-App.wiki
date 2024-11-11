@@ -65,7 +65,6 @@ async function userJoinEvent(req: AuthenticatedRequest, res: Response): Promise<
 
 
 ```
-
-Try-catch blocks are used to handle unexpected internal events, such as a database query error in the example above.
+Try-catch blocks are used to handle unexpected internal events, such as a database query error in the example above. Additionally, it is recommended to use console.error methods for easy identification of errors.
 
 

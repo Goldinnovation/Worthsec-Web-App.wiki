@@ -24,6 +24,9 @@ Whenever you create a feature, make an integration, or update a function or file
 
 Whenever you make a change or series of changes in the project, create a specific commit for each change. Follow these steps:
 
+
+## Example 1 - Creating a change:
+
 #### Step 1: Check Your Changes
 
 Use `git status` to view your uncommitted changes:
@@ -51,40 +54,29 @@ Use `git status` to view your uncommitted changes:
 
 ---
 
-</br>
-</br>
+<br><br><br>
 
-### Example 2 - Creating a Second, Related Change
+## Example 2 - Creating a Second, Related Change
 
-#### Step 1: check your changes:
+#### Step 1: Check Your Changes
 
-Use `git status` to review the files you modified: 
+Use `git status` to review the files you modified:
 
 ![image](https://github.com/user-attachments/assets/bc28f57d-7688-443a-a41e-a788f66dfadd)
 
-#### Step 2: Stage and Commit the Change: 
+#### Step 2: Stage and Commit the Change
 
 1. **Stage the Change**  
    Use `git add` to stage the file(s) related to your specific change.
    ```bash
    git add server/__tests__/Integration/
-  ```
 
 2. Create a commit which is related to the changes by following this steps: 
-   ```bash
-   git commit -m "Created the directory 'Integration' and a file called 'handleLogin.test.ts'. Started with creating an integration test for the login 
-   function 'handleLogin'."
+
+  ```bash
+ git commit -m "Created the 'Integration' directory and added 'handleLogin.test.ts' to start integration tests for the 'handleLogin' function."
    ```
 
 3. Push the commit:
   ```bash
-   git push 
-   ```
-
-
-
-
-
-
-
-
+   git push

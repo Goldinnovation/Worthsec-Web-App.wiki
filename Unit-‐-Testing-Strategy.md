@@ -1,31 +1,38 @@
-The project uses the Vitest library for unit and integration testing.
+# Testing with Vitest
 
-The tree below represents the structure of the test directory:
+The project uses the **Vitest** library for both unit and integration testing.
+
+## Test Directory Structure
+
+The following tree represents the structure of the test directory:
 
 ```plaintext
-│   └───__tests__   # Handles testing operations
-│       ├───Integration
-│       └───Unit
-│           ├───Auth 
-│           ├───Event  
-│           |   └───Error 
-│           └───User
+│   └───__tests__          # Handles testing operations
+│       ├───Integration    # Contains integration tests
+│       └───Unit           # Contains unit tests
+│           ├───Auth      # Tests related to authentication
+│           ├───Event     # Tests related to events
+│           │   └───Error # Tests related to event error handling
+│           └───User      # Tests related to user functionality
 
 
 ```
 
 Note:
 
-Each function has an individual error-handling test, which is executed in the error directory.
+Each function has an individual error-handling test, which is placed in the Error directory under the corresponding module.
 
 ---
 
-The test starts with a describe method that outlines the overall functionality of the function. Inside the describe function are multiple tests that emphasize the desired inputs and outputs.
-The execution of unit tests involves external factors, such as database queries; these processes are mocked using the vi.mock function from Vitest.
-The mock function in Vitest creates simulated versions of responses, preventing direct interactions with external factors.
+</br></br></br>
 
-Example: 
+# Test Structure and Execution
 
+The tests start with a describe block that outlines the overall functionality of the function being tested. Inside the describe block, multiple individual tests are defined to verify the desired inputs and outputs of the function.
+
+Since unit tests often involve external factors (such as database queries), these interactions are mocked using Vitest's vi.mock function. The mock function simulates external responses, preventing direct interactions with real external systems during the tests.
+
+# Example
 ```js
 
 

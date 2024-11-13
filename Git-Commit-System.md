@@ -1,51 +1,49 @@
- <div align="center">
-
- ### Welcome to the Git Code Comment System Guide page.
-</div>
 <div align="center">
 
-#### This project uses the Atomic Commit strategy
+### Welcome to the Git Code Commit System Guide
+
 </div>
 
-</br>
-</br>
-</br>
+<div align="center">
 
-####  What is an Atomic git commit?
+#### This project uses the Atomic Commit Strategy
 
-</br>
+</div>
 
-A Atomic Git commit is a commit strategy that focuses on a single action. 
+<br><br><br>
 
-### What does that mean? 
-</br>
-when ever you create a feature or integration, please commit!
-When ever you update a function or file, please commit!
+### What is an Atomic Git Commit?
 
+An Atomic Git commit is a strategy that focuses on keeping each commit dedicated to a single, isolated change.
 
-### How does it work? 
+### Why is this important?
 
-Whenever you do a change or multiple changes in the project, do a specified commit on the change. 
+Whenever you create a feature, make an integration, or update a function or file, it's important to commit each change individually. This makes it easier to review, track, and roll back specific changes if necessary.
 
-1. Use the command git status to see your changes: 
+### How Does It Work?
+
+Whenever you make a change or series of changes in the project, create a specific commit for each change. Follow these steps:
+
+#### Step 1: Check Your Changes
+
+Use `git status` to view your uncommitted changes:
 
 ![image](https://github.com/user-attachments/assets/2e2d224f-cb14-4a01-8786-900f99878cc1)
 
+#### Step 2: Stage and Commit Your Changes
+
+1. **Stage the Change**  
+   Use `git add` to stage the file(s) related to your specific change.
+   ```bash
+   git add README.md
 
 2. Create a commit which is related to the changes by following this steps: 
- 
-  2.1 Use git add on the specified change
-  ```bash
-   git add README.md 
-   ```
 
-
-  2.2 Describe the changes on the commit
   ```bash
   git commit -m"Updated the README file by changing the Headline Project Setup and Contribution Guide to Project Setup and Contribution Guide - Backend"
    ```
 
-  2.3 Push the commit:
+3. Push the commit:
   ```bash
    git push 
    ```
@@ -53,31 +51,35 @@ Whenever you do a change or multiple changes in the project, do a specified comm
 
 ---
 
-Example 2 - Related to the second change: 
+</br>
+</br>
 
-1. Use the command git status to see your changes:
+### Example 2 - Creating a Second, Related Change
+
+#### Step 1: check your changes:
+
+Use `git status` to review the files you modified: 
+
 ![image](https://github.com/user-attachments/assets/bc28f57d-7688-443a-a41e-a788f66dfadd)
 
-2. Create a commit which is related to the changes by following the steps: 
- 
-  2.1 Use git add on the specified change
+#### Step 2: Stage and Commit the Change: 
+
+1. **Stage the Change**  
+   Use `git add` to stage the file(s) related to your specific change.
    ```bash
    git add server/__tests__/Integration/
-   ```
+  ```
 
- 
-  2.2 Describe the changes on the commit
+2. Create a commit which is related to the changes by following this steps: 
    ```bash
    git commit -m "Created the directory 'Integration' and a file called 'handleLogin.test.ts'. Started with creating an integration test for the login 
    function 'handleLogin'."
    ```
 
-
-  2.3 Push the commit
-   ```bash
+3. Push the commit:
+  ```bash
    git push 
    ```
-
 
 
 

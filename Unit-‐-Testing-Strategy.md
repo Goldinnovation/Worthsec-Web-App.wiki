@@ -8,7 +8,7 @@ The tree below represents the structure of the test directory:
 │       └───Unit
 │           ├───Auth 
 │           ├───Event  
-│               └───Error 
+│           |   └───Error 
 │           └───User
 
 

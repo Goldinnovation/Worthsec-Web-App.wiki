@@ -9,9 +9,9 @@ This project uses two different types of comments: the first is a simple documen
 
 ### Documentation description comment
 
-The documentation comment provides a simple, single-line explanation of the algorithm. This approach is mostly used for explaining complex functions
+The documentation comment provides a simple, single-line explanation of the algorithm. This approach is mostly used for explaining complexe part functions that are procs
 
-Example: 
+### Example: 
 
 ```js
 /** This function queries the interests of the current user's friends and compares them with the current user's interests to add new, unique interests to the current user's interest data list  */
@@ -20,12 +20,15 @@ export const handlesuserFriendsInterest = (currentUserFriends: any | undefined, 
 ...
 }
 ```
+---
 
 ### JSDoc documentation
 
-The JSDoc documentation comment type provides more detailed explanations about a function. It includes information such as the purpose of the function, details about the arguments passed to the function, and the return values. These comments are placed at the top of each module function.
+The project uses JSDoc documentation comments to provide explicit explanations for each module function. These comments include information such as the function’s purpose, details of the arguments it receives, and its return values. They are placed at the top of each module function.
 
-Note: Currently, this project primarily uses module functions to handle server logic, but this might change in the future.Exmaple: 
+Note: Currently, this project primarily uses module functions to handle server logic, though this might change in the future.
+
+### Exmaple: 
 
 ```js
 /**

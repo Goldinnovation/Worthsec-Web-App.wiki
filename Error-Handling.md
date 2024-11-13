@@ -1,7 +1,13 @@
-The project uses two different approaches for error handling.
-The first approach is try-catch blocks, and the second is early return statements.
+The project uses two main approaches for error handling:
+1. **Early Return Statements** – to handle invalid inputs and avoid conditional nesting.
+2. **Try-Catch Blocks** – to manage unexpected errors, such as issues in asynchronous operations or database errors.
 
-### Early Return Statements:
+---
+
+### 1. Early Return Statements
+
+Early return statements are used to validate request data, by minimizing the use of nested `if-else` statements. This approach keeps the code clean and improves readability by immediately returning an error response if any required parameter is missing or invalid.
+
 ```js
 
 
@@ -18,9 +24,11 @@ The first approach is try-catch blocks, and the second is early return statement
 
 ```
 
-This approach is used to efficiently handle bad requests, avoiding the use of if-else statements
+---
 
-### Try-Catch Blocks
+### 2. Try-Catch Blocks
+
+Try-catch blocks are used to handle unexpected internal errors, such as database query issues, as shown in the example above. Additionally, it is recommended to use console.error to log errors for easier identification and debugging.
 
 ```js
 
@@ -65,6 +73,5 @@ async function userJoinEvent(req: AuthenticatedRequest, res: Response): Promise<
 
 
 ```
-Try-catch blocks are used to handle unexpected internal events, such as a database query error in the example above. Additionally, it is recommended to use console.error methods for easy identification of errors.
 
 
